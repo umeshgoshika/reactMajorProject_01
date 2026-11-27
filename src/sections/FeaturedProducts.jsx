@@ -10,6 +10,7 @@ const FeaturedProducts = () => {
           Summer Collection New Modern Design
         </p>
       </div>
+      
       <div className="flex flex-wrap justify-center gap-10">
         <FProductData />
       </div>

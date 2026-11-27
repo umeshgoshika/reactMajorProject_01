@@ -4,12 +4,11 @@
 1. create the react vite project  ✅ 
 2. setup up the tailwind css  ✅ 
 3. create the folders -   ✅ 
-    1. auth
-    2. components
-    3. pages
-    4. contexts
-    5. sections
-    6. routings
+    1. components
+    2. pages
+    3. contexts
+    4. sections
+    5. routings
 
 4. setup the routing ✅ 
     >> mainRouting 
@@ -73,8 +72,6 @@
     >> Contact form 
 
 16. Cart option 
-    >> portal 
-    >> context
     >> map the add to cart in the project 
 
 17. Deployment 

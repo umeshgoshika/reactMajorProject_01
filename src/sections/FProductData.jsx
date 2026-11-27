@@ -26,7 +26,6 @@ const FProductData = () => {
               </section>
             </NavLink>
           )
-
         })
       }
     </>

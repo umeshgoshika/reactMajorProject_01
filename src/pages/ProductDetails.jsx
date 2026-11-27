@@ -5,7 +5,9 @@ import { CartContext } from "../Contexts/CartContext";
 
 const ProductDetails = () => {
     const { Products } = useContext(MainDataContext);
+
     const { addToCart } = useContext(CartContext)
+    
     const { id } = useParams();
 
     const [val, setVal] = useState("1");

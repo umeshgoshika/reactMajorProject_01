@@ -13,6 +13,7 @@ const Contact = () => {
     setFormData((prev) => ({
       ...prev,
       [e.target.name]: e.target.value,
+    
     }));
   };
 

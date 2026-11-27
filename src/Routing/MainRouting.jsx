@@ -3,11 +3,6 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Layout from '../Layout'
 import Home from '../pages/Home'
 import Contact from '../pages/Contact'
-import Login from '../Auth/Login'
-import Register from '../Auth/Register'
-import Profile from '../pages/Profile'
-import PrivateRoute from './PrivateRoute'
-import ProtectedRoutes from './ProtectedRoutes'
 import Shop from '../pages/Shop'
 import Blog from '../pages/Blog'
 import About from '../pages/About'
@@ -32,48 +27,23 @@ const MainRouting = () => {
                     path: "/about",
                     element: <About />
                 },
-
                 {
-                    element: <ProtectedRoutes />,
-                    children: [
-                        {
-                            path: "/auth/profile",
-                            element: <Profile />
-                        },
-                        {
-                            path: "/auth/shop",
-                            element: <Shop />
-                        },
-                        {
-                            path: ":id",
-                            element: <ProductDetails />
-                        },
-                        {
-                            path: "/contact-us",
-                            element: <Contact />
-                        },
-                        {
-                            path: "/auth/cart",
-                            element: <Cart />
-                        },
-                    ]
+                    path: "/auth/shop",
+                    element: <Shop />
+                },
+                {
+                    path: ":id",
+                    element: <ProductDetails />
+                },
+                {
+                    path: "/contact-us",
+                    element: <Contact />
+                },
+                {
+                    path: "/auth/cart",
+                    element: <Cart />
                 },
 
-
-
-                {
-                    element: <PrivateRoute />,
-                    children: [
-                        {
-                            path: "/auth/login",
-                            element: <Login />
-                        },
-                        {
-                            path: "/auth/register",
-                            element: <Register />
-                        },
-                    ]
-                },
 
             ]
         }
